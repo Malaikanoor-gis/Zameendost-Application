@@ -1,3 +1,5 @@
+**👉 Open the app: https://malaikanoor-gis.github.io/Zameendost-Application/zameendost/index.html**
+
 # ZameenDost — زمین دوست
 
 Free irrigation advice for any field in Pakistan, from NASA satellites and weather. Piloted in Khushab.
